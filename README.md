@@ -30,5 +30,4 @@ Learning Goals
 • Incident Handling
 
 ────────
-
-iVoi1d
+IVOI1D
